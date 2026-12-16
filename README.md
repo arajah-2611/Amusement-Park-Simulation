@@ -120,11 +120,13 @@ The complete project report provides detailed documentation of the simulation mo
 
 ## 📁 Repository Structure
 
+```text
 amusement-park-simulation/
 │
 ├── README.md
 ├── Amusement_Park.spfx
 └── Project_Report.pdf
+```
 
 ## 🎓 Learning Outcomes
 
