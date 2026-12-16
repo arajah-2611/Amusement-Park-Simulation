@@ -1,4 +1,4 @@
-# 🎢 Amusement Park Operations Simulation Using Simio
+# 🎢 Amusement Park Simulation Using Simio
 
 <p align="center">
   <strong>Operations Analytics | Discrete-Event Simulation | Simio</strong>
